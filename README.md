@@ -42,6 +42,12 @@ A full-stack AI-powered interview preparation platform that helps students and j
   * Centralized access to resume analysis and interviews
   * Interview statistics
   * Recent activity
+ 
+## Screenshots
+<img width="1887" height="681" alt="image" src="https://github.com/user-attachments/assets/3ed98742-84b6-4b16-b163-65022279cee5" />
+<img width="1876" height="476" alt="image" src="https://github.com/user-attachments/assets/ab24e826-ff30-461e-88c6-a499bbfdadd2" />
+<img width="1880" height="527" alt="image" src="https://github.com/user-attachments/assets/578d6320-55c0-4ee3-bf68-5e99e49efeb8" />
+<img width="1872" height="656" alt="image" src="https://github.com/user-attachments/assets/4af03eee-aabd-419a-ae06-aaab0896837d" />
 
 ## Tech Stack
 
