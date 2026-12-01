@@ -44,10 +44,13 @@ A full-stack AI-powered interview preparation platform that helps students and j
   * Recent activity
  
 ## Screenshots
-<img width="1887" height="681" alt="image" src="https://github.com/user-attachments/assets/3ed98742-84b6-4b16-b163-65022279cee5" />
-<img width="1876" height="476" alt="image" src="https://github.com/user-attachments/assets/ab24e826-ff30-461e-88c6-a499bbfdadd2" />
-<img width="1880" height="527" alt="image" src="https://github.com/user-attachments/assets/578d6320-55c0-4ee3-bf68-5e99e49efeb8" />
-<img width="1872" height="656" alt="image" src="https://github.com/user-attachments/assets/4af03eee-aabd-419a-ae06-aaab0896837d" />
+<img width="1881" height="657" alt="image" src="https://github.com/user-attachments/assets/3b2b5606-4e94-452e-8fcd-538d05e05f50" />
+
+<img width="732" height="807" alt="image" src="https://github.com/user-attachments/assets/addd284a-ed6f-4a32-9c9d-f5062ccd4f71" />
+
+<img width="1897" height="796" alt="Screenshot 2026-12-01 082503" src="https://github.com/user-attachments/assets/c08b2319-c0d8-465c-8fb9-0ae74156247e" />
+
+<img width="1873" height="591" alt="Screenshot 2026-12-01 082552" src="https://github.com/user-attachments/assets/c1511a4d-3454-4562-a941-50596bdc29d7" />
 
 ## Tech Stack
 
